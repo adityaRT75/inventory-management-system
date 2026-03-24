@@ -1,0 +1,5 @@
+# Inventory Management System - Requirements
+
+streamlit==1.31.1
+pandas==2.2.0
+plotly==5.18.0
